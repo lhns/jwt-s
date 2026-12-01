@@ -8,7 +8,7 @@ name := (core.projectRefs.head / name).value
 
 val V = new {
   val betterMonadicFor = "0.3.1"
-  val bouncyCastle = "1.86"
+  val bouncyCastle = "1.87"
   val catsEffect = "3.7.0"
   val circe = "0.14.17"
   val http4s = "0.23.38"
