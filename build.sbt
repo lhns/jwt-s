@@ -19,7 +19,7 @@ val V = new {
   val scalaJavaTime = "2.7.0"
   val scalaLogging = "3.9.5"
   val scodecBits = "1.2.5"
-  val tapir = "1.13.33"
+  val tapir = "1.14.3"
 }
 
 lazy val commonSettings: SettingsDefinition = Def.settings(
